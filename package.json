@@ -23,7 +23,7 @@
     "remotion": "4.0.542"
   },
   "devDependencies": {
-    "@remotion/cli": "4.0.542",
+    "@remotion/cli": "4.0.550",
     "@vitejs/plugin-react": "6.3.0",
     "vite": "8.3.7"
   }
